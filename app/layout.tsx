@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
+import Script from 'next/script'
 import './globals.css'
 import { Header } from './header'
 import { Footer } from './footer'
@@ -43,6 +44,12 @@ export default function RootLayout({
       <body
         className={`${geist.variable} ${geistMono.variable} bg-white tracking-tight antialiased dark:bg-zinc-950`}
       >
+        <Script
+          defer
+          src="https://analytics.christojeffrey.com/script.js"
+          data-website-id="e23c907a-7077-4aca-9d19-364dccd658f3"
+          strategy="afterInteractive"
+        />
         <ThemeProvider
           enableSystem={true}
           attribute="class"
