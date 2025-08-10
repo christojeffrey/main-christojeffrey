@@ -59,8 +59,8 @@ export const EDUCATION: Education[] = [
       'Database',
       'Software Engineering',
       'Computational Logic',
-      'Operating System'
-    ]
+      'Operating System',
+    ],
   },
   {
     institution: 'University of Waterloo',
@@ -70,30 +70,33 @@ export const EDUCATION: Education[] = [
     location: 'Waterloo, Canada',
     achievements: [
       'Awarded fully funded Indonesian International Student Mobility Awards (IISMA) scholarship, selected from 12,000+ applicants',
-      'Coursework: Modern Global History (78%), Introductory Psychology (85%), The Physics of How Things Work (92%)'
-    ]
-  }
+      'Coursework: Modern Global History (78%), Introductory Psychology (85%), The Physics of How Things Work (92%)',
+    ],
+  },
 ]
 
 export const PROJECTS: Project[] = [
   {
     name: 'Resume Forge',
-    description: 'Resume builder incorporating shadcn/ui, Lucide icons, MongoDB, and Gemini AI for focused resume feedback with scoring system and chat functionality.',
+    description:
+      'Resume builder incorporating shadcn/ui, Lucide icons, MongoDB, and Gemini AI for focused resume feedback with scoring system and chat functionality.',
     link: '#',
     id: 'project1',
   },
   {
     name: 'effie.boo',
-    description: 'Project management tool for managing links to resources like Figma, Google Sheets, GitHub, and Docs. Backend in Firebase, middleware in NextJS, with 30 registered users and daily traffic.',
+    description:
+      'Project management tool for managing links to resources like Figma, Google Sheets, GitHub, and Docs. Backend in Firebase, middleware in NextJS, with 30 registered users and daily traffic.',
     link: 'https://effie.boo',
     id: 'project2',
   },
   {
     name: 'Freelance Projects',
-    description: 'Multiple projects including 3D interactive websites and industrial machine scheduling solutions, consistently meeting deadlines and receiving positive client feedback.',
+    description:
+      'Multiple projects including 3D interactive websites and industrial machine scheduling solutions, consistently meeting deadlines and receiving positive client feedback.',
     link: '#',
     id: 'project3',
-  }
+  },
 ]
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
@@ -107,9 +110,9 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     id: 'work1',
     achievements: [
       'Developed 5 full web pages and company landing page, increasing credibility and brand trust',
-      'Managed company\'s first hackathon competition, contacting 250+ companies, resulting in 3 confirmed sponsors',
-      'Led a team of 3 multinational interns to create proposal materials, media plans, and competition website'
-    ]
+      "Managed company's first hackathon competition, contacting 250+ companies, resulting in 3 confirmed sponsors",
+      'Led a team of 3 multinational interns to create proposal materials, media plans, and competition website',
+    ],
   },
   {
     company: 'GDP Labs',
@@ -121,8 +124,8 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     id: 'work2',
     achievements: [
       'Developed version 3.0 of a vulnerability assessment tool using microservice architecture',
-      'Collaborated to create platform architecture, build the tool, and write user documentation'
-    ]
+      'Collaborated to create platform architecture, build the tool, and write user documentation',
+    ],
   },
   {
     company: 'tiket.com',
@@ -135,8 +138,8 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     achievements: [
       'Fixed around 25 frontend bugs in the payment and refund system, enhancing platform stability',
       'Updated division-wide icons in React during the Blibli merger to maintain clear UI',
-      'Collaborated with a multinational team in an agile environment'
-    ]
+      'Collaborated with a multinational team in an agile environment',
+    ],
   },
   {
     company: 'reekan',
@@ -148,40 +151,52 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     id: 'work4',
     achievements: [
       'Built the backend for an MVP education platform from scratch, delivering 9 endpoints within one month',
-      'Implemented authentication features including login, registration, and password reset with OTP via email'
-    ]
-  }
+      'Implemented authentication features including login, registration, and password reset with OTP via email',
+    ],
+  },
 ]
 
 export const SKILLS: Skill[] = [
   {
     category: 'Programming Languages',
-    skills: ['TypeScript', 'JavaScript', 'Python', 'Go']
+    skills: ['TypeScript', 'JavaScript', 'Python', 'Go'],
   },
   {
     category: 'Frameworks',
-    skills: ['React', 'NextJS', 'Gin', 'FastAPI']
+    skills: ['React', 'NextJS', 'Gin', 'FastAPI'],
   },
   {
     category: 'Databases',
-    skills: ['MongoDB', 'Supabase', 'Firebase']
+    skills: ['MongoDB', 'Supabase', 'Firebase'],
   },
   {
     category: 'Tools & Libraries',
-    skills: ['ThreeJS', 'Jotai', 'shadcn/ui', 'Vercel AI SDK', 'Podman', 'RabbitMQ', 'Google Tag Manager', 'Google Analytics', 'Microsoft Clarity', 'Vercel', 'Kinde']
+    skills: [
+      'ThreeJS',
+      'Jotai',
+      'shadcn/ui',
+      'Vercel AI SDK',
+      'Podman',
+      'RabbitMQ',
+      'Google Tag Manager',
+      'Google Analytics',
+      'Microsoft Clarity',
+      'Vercel',
+      'Kinde',
+    ],
   },
   {
     category: 'Languages',
-    skills: ['English (Duolingo English Test 140)', 'Indonesian (Native)']
-  }
+    skills: ['English (Duolingo English Test 140)', 'Indonesian (Native)'],
+  },
 ]
 
 export const COMPETITIONS = [
   {
     title: '5th Place GarudaHacks 5.0 - Hackathon',
     description: 'Team of 3',
-    date: 'July 2024'
-  }
+    date: 'July 2024',
+  },
 ]
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -207,7 +222,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     title: 'How to Export Metadata from MDX for Next.js SEO',
-    description: 'A guide on exporting metadata from MDX files to leverage Next.js SEO features.',
+    description:
+      'A guide on exporting metadata from MDX files to leverage Next.js SEO features.',
     link: '/blog/example-mdx-metadata',
     uid: 'blog-4',
   },
@@ -216,11 +232,11 @@ export const BLOG_POSTS: BlogPost[] = [
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     label: 'Github',
-    link: 'https://github.com/christopherjeffrey',
+    link: 'https://github.com/christojeffrey',
   },
   {
     label: 'LinkedIn',
-    link: 'https://www.linkedin.com/in/christopherjeffrey',
+    link: 'https://www.linkedin.com/in/christojeffrey',
   },
   {
     label: 'Portfolio',
